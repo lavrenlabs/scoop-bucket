@@ -1,19 +1,19 @@
 {
-    "version": "3.11.3",
+    "version": "3.12.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lavrenlabs/diaspar-releases/releases/download/v3.11.3/diaspar_windows_amd64.zip",
+            "url": "https://github.com/lavrenlabs/diaspar-releases/releases/download/v3.12.0/diaspar_windows_amd64.zip",
             "bin": [
                 "diaspar.exe"
             ],
-            "hash": "53e19718cf92b71c06564c487085a2e6027695e2395f0cda7f8cab42db125d85"
+            "hash": "984ffd074603ce816d5de530e14e17640df2af8cad4ae4bb44219fce5e94ad7c"
         },
         "arm64": {
-            "url": "https://github.com/lavrenlabs/diaspar-releases/releases/download/v3.11.3/diaspar_windows_arm64.zip",
+            "url": "https://github.com/lavrenlabs/diaspar-releases/releases/download/v3.12.0/diaspar_windows_arm64.zip",
             "bin": [
                 "diaspar.exe"
             ],
-            "hash": "c69c90f7bcc91007f9415825e8a6e4705378fc02700a17016a6eaf6c200324dd"
+            "hash": "7fde9f45df1b5e30241d21c498bde35911decb54f12d17195090886462a4cc61"
         }
     },
     "homepage": "https://github.com/lavrenlabs/diaspar-releases",
